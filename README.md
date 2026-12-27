@@ -1,6 +1,6 @@
 Cipmail Network
 
-Micromail is a single-file, browser-based Proof-of-Work (PoW) blockchain, P2P token transfer system, and decentralized-style messaging app inspired by minimalist hardware computing.
+Cipmail is a single-file, browser-based Proof-of-Work (PoW) blockchain, P2P token transfer system, and decentralized-style messaging app inspired by minimalist hardware computing.
 • Live App: [netlify.app](https://cipmail.netlify.app/)
 • Creator Node: Admin
 
