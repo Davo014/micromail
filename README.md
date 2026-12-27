@@ -1,7 +1,7 @@
-Micromail Network
+Cipmail Network
 
 Micromail is a single-file, browser-based Proof-of-Work (PoW) blockchain, P2P token transfer system, and decentralized-style messaging app inspired by minimalist hardware computing.
-• Live App: netlify.app
+• Live App: [netlify.app](https://cipmail.netlify.app/)
 • Creator Node: Admin
 
 Key Features
@@ -17,14 +17,14 @@ Key Features
 
 Security Architecture (RPC Shield)
 
-Micromail uses a zero-trust client model backed by PostgreSQL / Supabase:
+Cipmail uses a zero-trust client model backed by PostgreSQL / Supabase:
 1. Client-Side Salted Hashing: Passphrases are hashed with SHA-256 (microcoin_salt_v1_) in the browser before being sent over the network. The password column is blocked from the public REST API (REVOKE SELECT (password)).
 2. No Direct Table Writes: Public INSERT, UPDATE, and DELETE permissions are revoked from anonymous API keys.
 3. Server-Side RPC Verification: Every critical operation—node registration (register_node), P2P transfers (transfer_mmc), mail dispatch (send_mail_rpc), quota purchases (buy_quota_rpc), and block submissions (submit_block_rpc)—runs inside SECURITY DEFINER PostgreSQL functions that check credentials, lock rows against race conditions (FOR UPDATE), and recompute SHA-256 hashes server-side before minting rewards.
 
 Quick Start
 
-1. Open netlify.app
+1. Open https://cipmail.netlify.app/
 2. Enter a Username and Passphrase to create or access your cloud node from any device.
 3. Choose a CPU thread mode and click Start Miner to earn MMC.
 4. Click any registered node tag to auto-fill the recipient field and send a message or transfer MMC.
